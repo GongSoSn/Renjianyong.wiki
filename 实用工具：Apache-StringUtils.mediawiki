@@ -1,8 +1,9 @@
  1.isEmpty(CharSeqences CS) : 判断字符序列CS中是不是存在“null”或者""(空);      
 
 
- 源码： public static boolean isEmpty(final CharSequence cs) {
-        return cs == null || cs.length() == 0;
+    源码：
+        public static boolean isEmpty(final CharSequence cs) {
+              return cs == null || cs.length() == 0;
             }
     
           它是会处理null的。
